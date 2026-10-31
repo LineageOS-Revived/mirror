@@ -46,6 +46,7 @@
   <project name="LineageOS-Revived/android_kernel_lge_hammerhead" />
   <project name="LineageOS-Revived/android_kernel_motorola_msm8953" />
   <project name="LineageOS-Revived/android_kernel_motorola_msm8996" />
+  <project name="LineageOS-Revived/android_kernel_samsung_universal7880" />
   <project name="LineageOS-Revived/android_libcore" />
   <project name="LineageOS-Revived/android_lineage-sdk" />
   <project name="LineageOS-Revived/android_packages_apps_Bluetooth" />
@@ -70,6 +71,7 @@
   <project name="LineageOS-Revived/android_packages_inputmethods_LatinIME" />
   <project name="LineageOS-Revived/android_packages_modules_Connectivity" />
   <project name="LineageOS-Revived/android_packages_modules_NetworkStack" />
+  <project name="LineageOS-Revived/android_packages_modules_adb" />
   <project name="LineageOS-Revived/android_packages_overlays_Lineage" />
   <project name="LineageOS-Revived/android_packages_providers_TelephonyProvider" />
   <project name="LineageOS-Revived/android_packages_services_Telecomm" />
@@ -77,7 +79,9 @@
   <project name="LineageOS-Revived/android_prebuilts_abi-dumps_vndk" />
   <project name="LineageOS-Revived/android_system_bpf" />
   <project name="LineageOS-Revived/android_system_bt" />
+  <project name="LineageOS-Revived/android_system_ca-certificates" />
   <project name="LineageOS-Revived/android_system_core" />
+  <project name="LineageOS-Revived/android_system_media" />
   <project name="LineageOS-Revived/android_system_netd" />
   <project name="LineageOS-Revived/android_system_security" />
   <project name="LineageOS-Revived/android_system_sepolicy" />
